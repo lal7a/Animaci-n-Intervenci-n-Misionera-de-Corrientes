@@ -7,7 +7,7 @@
         "_id": 1,
         "description": "Marcha de Vedoya primera parte",
         "attaches": [],
-        "fecha_ms": "-4784572800000"
+        "fecha_avance": "2025-01-01T00:00:00Z"
       },
       "geometry": {
         "type": "MultiLineString",
@@ -115,7 +115,7 @@
         "_id": 2,
         "description": "Segunda parte Trayecto de Vedoya",
         "attaches": [],
-        "fecha_ms": "-4784486400000"
+        "fecha_avance": "2025-01-02T00:00:00Z"
       },
       "geometry": {
         "type": "MultiLineString",
@@ -199,7 +199,7 @@
         "_id": 3,
         "description": "Llegada de Vedoya a Corrientes Capital",
         "attaches": [],
-        "fecha_ms": "-4784400000000"
+        "fecha_avance": "2025-01-03T00:00:00Z"
       },
       "geometry": {
         "type": "MultiLineString",
